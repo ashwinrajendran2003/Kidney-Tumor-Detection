@@ -1,25 +1,34 @@
-🩺 Kidney Tumor Detection Using Deep Learning
-📌 Overview
+🩺 KIDNEY TUMOR DETECTION USING DEEP LEARNING
+1. PROJECT OVERVIEW
 
-Kidney Tumor Detection Using Deep Learning is a medical image classification project that uses Convolutional Neural Networks (CNNs) to identify potential kidney tumors from medical CT scan images.
+Kidney Tumor Detection Using Deep Learning is a medical image classification project developed using Convolutional Neural Networks (CNNs) to identify potential kidney tumors from medical CT scan images.
 
-The project aims to automate the image classification process by training a deep learning model to distinguish between normal kidney images and images containing tumors.
+The main objective of this project is to automate the kidney image classification process by training a deep learning model to distinguish between:
 
-A Flask-based web application provides an interface where users can upload medical images and view the model's prediction.
+Normal: Kidney images without identified tumors.
+Tumor: Kidney images containing tumors.
 
-🎯 Problem Statement
+A Flask-based web application is developed to provide a user-friendly interface where users can upload kidney CT scan images and view the model's prediction.
 
-Identifying kidney tumors through medical imaging requires careful examination of scan images. Manual analysis can be time-consuming and requires specialized medical expertise.
+2. PROBLEM STATEMENT
 
-This project explores the application of deep learning and computer vision to automate kidney image classification and provide preliminary predictions that could support further medical evaluation.
+Identifying kidney tumors through medical imaging requires careful examination of CT scan images. Manual analysis can be time-consuming and requires specialized medical expertise.
 
-🎯 Project Objectives
-Develop a deep learning model for kidney tumor image classification.
-Apply image preprocessing techniques to prepare medical images for training.
-Train a CNN model to identify patterns associated with normal and tumor-affected kidney images.
-Evaluate model performance using classification metrics.
-Develop a web-based interface for image upload and prediction.
-🛠️ Technologies Used
+This project explores the application of Deep Learning and Computer Vision to automate kidney image classification and provide preliminary predictions that could support further medical evaluation.
+
+3. PROJECT OBJECTIVES
+
+The primary objectives of this project are:
+
+To develop a deep learning model for kidney tumor image classification.
+To apply image preprocessing techniques to prepare medical images for training.
+To train a CNN model to identify patterns associated with normal and tumor-affected kidney images.
+To evaluate model performance using classification metrics.
+To develop a web-based interface for image upload and prediction.
+4. TECHNOLOGIES AND TOOLS USED
+
+The following technologies and tools are used in this project:
+
 Technology	Purpose
 Python	Programming Language
 TensorFlow / Keras	Deep Learning Framework
@@ -29,135 +38,184 @@ NumPy	Numerical Computation
 Pandas	Data Handling
 Matplotlib	Data Visualization
 Flask	Web Application Framework
-HTML / CSS	Frontend Development
-📂 Dataset
+HTML	Web Page Structure
+CSS	Web Page Styling
+5. DATASET DESCRIPTION
 
 The project documentation references a kidney CT scan image dataset containing approximately 8,400 images obtained from King Abdullah University Hospital (KAUH).
 
-The dataset contains two primary categories:
+The dataset is divided into two primary categories:
 
-Category	Description
+Dataset Category	Description
 Normal	Kidney images without identified tumors
 Tumor	Kidney images containing tumors
-Dataset Preparation
-Training and validation split: 70:30.
-Image resizing and normalization.
-Data augmentation techniques.
-Rotation and horizontal flipping.
+5.1 DATASET PREPROCESSING
+
+The following preprocessing techniques are described in the project workflow:
+
+Image resizing.
+Color conversion.
+Pixel normalization.
+Data augmentation.
 Image scaling.
-⚙️ Methodology
+Rotation and horizontal flipping.
+5.2 DATASET SPLITTING
 
-The project follows a deep learning-based image classification pipeline.
+The documented training workflow uses the following split:
 
-1. Dataset Collection
+Dataset	Percentage
+Training Dataset	70%
+Validation Dataset	30%
+Total	100%
+6. METHODOLOGY
 
-Collect labeled kidney CT scan images for normal and tumor categories.
+The project follows a deep learning-based image classification pipeline consisting of the following stages.
 
-2. Image Preprocessing
+6.1 DATASET COLLECTION
 
-Prepare images for model training through:
+Collect labeled kidney CT scan images belonging to the Normal and Tumor categories.
+
+6.2 IMAGE PREPROCESSING
+
+Prepare the collected images for model training through:
 
 Image resizing.
 Color conversion.
 Pixel normalization.
 Data augmentation.
 Dataset preparation.
-3. CNN Model Development
+6.3 CNN MODEL DEVELOPMENT
 
-Develop a Convolutional Neural Network to extract relevant image features and classify kidney images.
+Develop a Convolutional Neural Network (CNN) to extract relevant image features and classify kidney images.
 
-The CNN architecture uses convolutional and max-pooling layers for feature extraction, followed by fully connected layers for classification.
+The CNN architecture uses:
 
-4. Model Training
+Convolutional layers for feature extraction.
+Max-pooling layers for dimensionality reduction.
+Fully connected layers for classification.
+An output layer for predicting the image category.
+6.4 MODEL TRAINING
 
-Train the classification model using the prepared dataset and evaluate its performance using training and validation data.
+Train the CNN classification model using the prepared dataset.
 
-5. Model Evaluation
+The model learns image patterns associated with normal kidney images and tumor-affected kidney images through the training process.
 
-Evaluate the trained model using classification performance metrics:
+6.5 MODEL EVALUATION
+
+Evaluate the trained model using the following performance metrics:
 
 Accuracy
 Precision
 Recall
 Loss
-6. Web Application Integration
+6.6 WEB APPLICATION INTEGRATION
 
-Integrate the trained model with a Flask-based web application.
+Integrate the trained CNN model into a Flask-based web application.
 
-Users can upload an image through the interface and receive the model's classification output.
+The application allows users to:
 
-🔄 Application Workflow
-User opens the web application.
+Upload kidney CT scan images.
+Process uploaded images.
+Generate predictions using the trained model.
+View the classification results through the web interface.
+7. APPLICATION WORKFLOW
+
+The application follows the workflow below:
+
+User opens the Flask-based web application.
 User uploads a kidney CT scan image.
-The uploaded image is processed into the model's expected input format.
-The trained CNN model generates a prediction.
-The application displays the classification result.
-🔍 Prediction Categories
-Prediction	Description
+The uploaded image is preprocessed into the model's expected input format.
+The trained CNN model analyzes the image.
+The model generates a classification prediction.
+The application displays the prediction result.
+8. PREDICTION CATEGORIES
+
+The model is designed to classify uploaded images into the following categories:
+
+Prediction Output	Description
 🔴 Tumor Found	The model predicts the presence of a tumor.
 🟢 No Tumor Found	The model predicts a normal kidney image.
-📊 Project Results
+9. PROJECT RESULTS
 
-The documentation includes example outputs for both normal and tumor kidney images, along with screenshots of the web application.
+The project documentation includes example outputs for both normal and tumor kidney images, along with screenshots of the web application.
 
-The reported model performance varies across sections of the original project documentation. Therefore, verified test-set metrics will be added after reviewing the actual training code and evaluation results.
+The reported model performance varies across sections of the original project documentation. Therefore, verified test-set performance metrics will be added after reviewing the actual training code and evaluation results.
 
-💻 Installation and Setup
-Prerequisites
+9.1 PERFORMANCE EVALUATION
 
-Make sure the following software is installed:
+The following metrics are considered for evaluating the model:
+
+Metric	Description
+Accuracy	Measures the overall correctness of predictions.
+Precision	Measures the proportion of positive predictions that are correct.
+Recall	Measures the proportion of actual positive cases identified.
+Loss	Measures the model's prediction error during training and evaluation.
+10. INSTALLATION AND SETUP
+10.1 PREREQUISITES
+
+Ensure that the following software and tools are installed:
 
 Python 3.x
-pip
+pip (Python Package Manager)
 Git
-Steps to Run the Project
+Visual Studio Code
+10.2 CLONE THE REPOSITORY
 
-1. Clone the repository
+Open the terminal and execute:
 
 bash
 git clone https://github.com/ashwinrajendran2003/Kidney-Tumor-Detection.git
 
-
-2. Navigate to the project directory
-
+10.3 NAVIGATE TO THE PROJECT DIRECTORY
 bash
 cd Kidney-Tumor-Detection
 
-
-3. Install the required dependencies
-
+10.4 INSTALL REQUIRED DEPENDENCIES
 bash
 pip install -r requirements.txt
 
-
-4. Run the Flask application
-
+10.5 RUN THE FLASK APPLICATION
 bash
 python app.py
 
 
-Note: Adjust the application entry-point command if your Flask file has a different name.
+Note: The application entry-point filename and dependency file should match the actual project files.
 
-🚀 Future Enhancements
+11. FUTURE ENHANCEMENTS
+
+The following improvements can be explored in future versions:
+
 Experiment with advanced CNN architectures and transfer learning.
 Improve model generalization through additional validation.
-Incorporate explainable AI techniques such as Grad-CAM.
+Incorporate Explainable AI techniques such as Grad-CAM.
 Explore kidney tumor localization and image segmentation.
 Improve the web application interface and prediction reporting.
-Evaluate performance on independent medical imaging datasets.
-⚠️ Disclaimer
+Evaluate model performance on independent medical imaging datasets.
+12. DISCLAIMER
 
 This project is developed for academic and educational purposes only.
 
-The predictions generated by the model are experimental and must not be considered medical diagnoses. Clinical decisions should always be made by qualified healthcare professionals.
+The predictions generated by the model are experimental and must not be considered medical diagnoses.
 
-👨‍💻 Contributors
+Clinical decisions should always be made by qualified healthcare professionals.
+
+13. PROJECT CONTRIBUTORS
+
+The project was developed with contributions from:
+
 Shiva Phanindra
 Ayyappa Reddy
-🙏 Acknowledgements
+14. ACKNOWLEDGEMENTS
 
 We acknowledge the guidance and support provided by our project guide and department during the development of this academic project.
 
-Project: Kidney Tumor Detection Using Deep Learning
+PROJECT INFORMATION
+Category	Details
+Project Title	Kidney Tumor Detection Using Deep Learning
+Domain	Deep Learning
+Subdomain	Computer Vision
+Application	Medical Image Classification
+Framework	TensorFlow / Keras and Flask
+Repository	Kidney-Tumor-Detection
 
-Domain: Deep Learning | Computer Vision | Medical Image Classification
+Developed for Academic and Educational Purposes.
