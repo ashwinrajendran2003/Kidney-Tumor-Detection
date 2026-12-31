@@ -114,22 +114,6 @@ The documentation includes example outputs for both normal and tumor kidney imag
 
 The reported model performance varies across sections of the original project documentation. Therefore, verified test-set metrics will be added after reviewing the actual training code and evaluation results.
 
-## Project Structure
-
-```text
-Kidney-Tumor-Detection/
-│
-├── app.py
-├── model/
-├── templates/
-├── static/
-├── notebooks/
-├── screenshots/
-├── requirements.txt
-└── README.md
-```
-
-*The directory structure above represents the intended repository organization and should be adjusted to match the actual source code.*
 
 ## Installation and Setup
 
